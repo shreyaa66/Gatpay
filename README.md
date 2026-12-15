@@ -189,3 +189,4 @@ The code is ready for live payments. What still stands between it and real money
 - No two-factor login or password reset email yet; add both before production use with many users.
 - Webhook URL checks block private addresses at save and delivery time, but not DNS rebinding in between. Put outbound
   webhook traffic behind an egress proxy if that matters in your environment.
+
