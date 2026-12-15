@@ -1,0 +1,36 @@
+{
+  "name": "gatpay-backend",
+  "version": "1.0.0",
+  "description": "GatPay payment gateway API (Razorpay as the licensed processor)",
+  "main": "src/server.js",
+  "directories": {
+    "test": "node --test --test-concurrency=1 test/*.test.js"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "migrate": "node scripts/migrate.js",
+    "create-admin": "node scripts/create-admin.js",
+    "test": "node --test --test-concurrency=1 test/*.test.js"
+  },
+  "license": "UNLICENSED",
+  "type": "commonjs",
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "cookie-parser": "^1.4.7",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "express-rate-limit": "^8.7.5",
+    "helmet": "^9.0.0",
+    "jsonwebtoken": "^9.0.3",
+    "mysql2": "^3.26.5",
+    "razorpay": "^2.9.8"
+  },
+  "devDependencies": {
+    "supertest": "^7.3.2"
+  },
+  "private": true,
+  "engines": {
+    "node": ">=20"
+  }
+}

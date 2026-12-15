@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Complete your payment · GatPay</title>
+  <link rel="stylesheet" href="/static/pay.css">
+</head>
+<body>
+  <main class="card" aria-live="polite">
+    <div id="mode-badge" class="badge" hidden>Test mode · no real money moves</div>
+    <header>
+      <p class="label">Paying</p>
+      <h1 id="merchant">Loading…</h1>
+      <p id="description" class="muted"></p>
+    </header>
+
+    <section class="amount-row">
+      <span class="label">Amount</span>
+      <span id="amount" class="amount">—</span>
+    </section>
+    <p id="receipt" class="muted small"></p>
+
+    <div id="message" class="message" hidden></div>
+
+    <button id="pay" class="pay" type="button" disabled>Pay now</button>
+
+    <footer class="small muted">
+      <span class="lock" aria-hidden="true">🔒</span>
+      Card, UPI, netbanking and wallet details are entered on Razorpay's secure checkout and never reach this merchant.
+      <div class="ref">Order <code id="order-id"></code></div>
+    </footer>
+  </main>
+
+  <script src="https://checkout.razorpay.com/v1/checkout.js"></script>
+  <script src="/static/pay.js"></script>
+</body>
+</html>

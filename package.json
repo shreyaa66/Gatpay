@@ -1,0 +1,15 @@
+{
+  "name": "gatpay",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Multi-merchant payment gateway platform built on Razorpay",
+  "scripts": {
+    "install:all": "npm --prefix backend install && npm --prefix frontend install",
+    "migrate": "npm --prefix backend run migrate",
+    "dev:api": "npm --prefix backend run dev",
+    "dev:web": "npm --prefix frontend run dev",
+    "build": "npm --prefix frontend run build",
+    "start": "npm --prefix backend start",
+    "test": "npm --prefix backend test"
+  }
+}
